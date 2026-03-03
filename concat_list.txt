@@ -1,0 +1,4 @@
+file 'C:/Users/erena/OneDrive/Desktop/AI_Reklam_Projesi/seher_pantolon_sahne1.mp4'
+file 'C:/Users/erena/OneDrive/Desktop/AI_Reklam_Projesi/seher_pantolon_sahne2.mp4'
+file 'C:/Users/erena/OneDrive/Desktop/AI_Reklam_Projesi/seher_pantolon_sahne3.mp4'
+file 'C:/Users/erena/OneDrive/Desktop/AI_Reklam_Projesi/seher_pantolon_sahne4.mp4'
